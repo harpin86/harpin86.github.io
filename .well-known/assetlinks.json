@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.harpin86.twa",
+    "sha256_cert_fingerprints": ["83:37:63:F4:C8:15:2B:35:DD:32:0B:27:2F:F0:BB:54:E7:0A:0F:08:AA:36:78:F4:E4:BB:D2:CF:A3:F9:53:3D"]
+  }
+}]
